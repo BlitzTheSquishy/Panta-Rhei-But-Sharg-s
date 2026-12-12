@@ -271,8 +271,8 @@
   components:
   - type: VisualOrgan
     data:
-      sprite: Mobs/Customization/eyes.rsi # Delta V - Different eyes
-      state: eyes
+      sprite: _Euphoria/Mobs/Customization/eyes.rsi # Euphoria - Eyes fixed
+      state: teshari_eyes
 
 - type: entity
   parent: [ OrganBaseTongue, OrganResomiInternal ]
