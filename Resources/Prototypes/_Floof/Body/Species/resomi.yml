@@ -208,7 +208,7 @@
   components:
   - type: VisualOrgan
     data:
-      sprite: _Floof/Mobs/Species/Resomi/parts.rsi
+      sprite: _Euphoria/Mobs/Species/Resomi/parts.rsi # Euphoria - Replace with nicer sprites
   - type: VisualOrganMarkings
     markingData:
       group: Resomi
@@ -219,7 +219,7 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: _Floof/Mobs/Species/Resomi/parts.rsi
+    sprite: _Euphoria/Mobs/Species/Resomi/parts.rsi # Euphoria - Replace with nicer sprites
 
 - type: entity
   parent: [ OrganBaseTorsoSexed, OrganBaseTorso, OrganResomiExternal ]
