@@ -1,0 +1,119 @@
+{
+    "version": 1,
+    "license": "CC BY-SA 3.0",
+    "copyright": "Taken from https://github.com/Skyrat-SS13/Skyrat-tg/commit/dfa96220371d6fd66162c703c31851d1d8094cd4",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "teshari_head_m",
+            "directions": 4
+        },
+        {
+            "name": "teshari_head_f",
+            "directions": 4
+        },
+        {
+            "name": "teshari_chest_m",
+            "directions": 4
+        },
+        {
+            "name": "teshari_chest_f",
+            "directions": 4
+        },
+        {
+            "name": "teshari_l_arm",
+            "directions": 4
+        },
+        {
+            "name": "teshari_l_hand",
+            "directions": 4
+        },
+        {
+            "name": "teshari_l_hand_behind",
+            "directions": 4
+        },
+        {
+            "name": "teshari_r_arm",
+            "directions": 4
+        },
+        {
+            "name": "teshari_r_hand",
+            "directions": 4
+        },
+        {
+            "name": "teshari_r_hand_behind",
+            "directions": 4
+        },
+        {
+            "name": "teshari_l_leg",
+            "directions": 4
+        },
+        {
+            "name": "teshari_r_leg",
+            "directions": 4
+        },
+        {
+            "name": "digitigrade_1_l_leg",
+            "directions": 4
+        },
+        {
+            "name": "digitigrade_1_r_leg",
+            "directions": 4
+        },
+        {
+            "name": "digitigrade_2_l_leg",
+            "directions": 4
+        },
+        {
+            "name": "digitigrade_2_r_leg",
+            "directions": 4
+        },
+        {
+            "name": "digitigrade_l_leg",
+            "directions": 4
+        },
+        {
+            "name": "digitigrade_r_leg",
+            "directions": 4
+        },
+        {
+            "name": "Assembled",
+            "directions": 4
+        },
+        {
+            "name": "husk_head",
+            "directions": 4
+        },
+        {
+            "name": "husk_chest",
+            "directions": 4
+        },
+        {
+            "name": "husk_r_arm",
+            "directions": 4
+        },
+        {
+            "name": "husk_l_arm",
+            "directions": 4
+        },
+        {
+            "name": "husk_r_hand",
+            "directions": 4
+        },
+        {
+            "name": "husk_l_hand",
+            "directions": 4
+        },
+        {
+            "name": "husk_r_leg",
+            "directions": 4
+        },
+        {
+            "name": "husk_l_leg",
+            "directions": 4
+        }
+    ]
+}
