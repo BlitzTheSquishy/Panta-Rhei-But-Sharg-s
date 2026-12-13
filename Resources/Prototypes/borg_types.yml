@@ -62,6 +62,7 @@
   - type: Fiber
     fiberMaterial: fibers-plasteel
     fiberColor: fibers-orange
+  - type: Crawler # Euphoria - Quadborgs had it prior to parenting, so it's been added to engi borgs as base.
 
   radioChannels:
   - Engineering
