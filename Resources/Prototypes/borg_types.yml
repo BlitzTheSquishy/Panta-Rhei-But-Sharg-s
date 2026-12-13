@@ -114,6 +114,7 @@
     fiberColor: fibers-brown
   - type: AccessReader
     access: [["Command"], ["Robotics"], ["Salvage"]]
+  - type: Crawler # Euphoria - Quadborgs had it prior to parenting, so it's been added to salv borgs as base.
 
   radioChannels:
   - Supply

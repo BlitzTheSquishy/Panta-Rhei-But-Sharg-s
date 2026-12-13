@@ -103,31 +103,11 @@
 # Salvage quadborg
 - type: borgType
   id: quadmining
+  parent: mining # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisMining
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleCargo
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMining
-  - BorgModuleTraversal
-  - BorgModuleAppraisal
-  lawset: Salvage #DeltaV - Custom Lawset
-  job: SalvageSpecialist # DeltaV - borg job requirements
-  addComponents: # DeltaV - fibers, departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-brown
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Salvage"]]
-  - type: Crawler
-  radioChannels:
-  - Supply
-  - Science
+  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -152,12 +132,7 @@
   spriteNoMindState: quadsalv_e_r
   spriteToggleLightState: quadsalv_l
   # Pet
-  petSuccessString: petting-success-salvage-cyborg
-  petFailureString: petting-failure-salvage-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#af9366"
-  pdaAccentVerticalColor: "#8900c9"
-  # Euphoria end
+  # Euphoria - removed for parenting
 
 
 # Medical quadborg
