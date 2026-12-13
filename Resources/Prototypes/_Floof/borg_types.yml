@@ -1,24 +1,9 @@
 # Generic quadborg
 - type: borgType
   id: quadgeneric
+  parent: generic
   # Description
   dummyPrototype: QuadChassisGeneric
-  # Functional
-  extraModuleCount: 5
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    # - BorgModuleScience
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleInflatable
-  - BorgModuleArtifact
-  - BorgModuleAnomaly
-  radioChannels:
-  - Science
-  addComponents:
-  - type: Crawler
-  # Visual
   clientComponents:
   - type: Sprite
     scale: 0.75, 0.75
@@ -41,9 +26,6 @@
   spriteHasMindState: quadgen_e
   spriteNoMindState: quadgen_e_r
   spriteToggleLightState: quadgen_l
-  # Pet
-  petSuccessString: petting-success-generic-cyborg
-  petFailureString: petting-failure-generic-cyborg
 
 # Engineering quadborg
 - type: borgType
