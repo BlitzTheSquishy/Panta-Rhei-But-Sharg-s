@@ -30,32 +30,10 @@
 # Engineering quadborg
 - type: borgType
   id: quadengineering
+  parent: engineering
   # Description
   dummyPrototype: QuadChassisEngineer
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleEngineering
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleConstruction
-  - BorgModuleRCD
-  - BorgModuleCable
-  radioChannels:
-  - Science
-  - Engineering
-  lawset: Engineer # DeltaV - Custom lawset
-  job: StationEngineer # DeltaV - borg job requirements
-  addComponents: # DeltaV - departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-orange
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Engineering"]]
-  - type: Crawler
-  # Visual
   clientComponents:
   - type: Sprite
     scale: 0.75, 0.75
@@ -78,13 +56,6 @@
   spriteHasMindState: quadengi_e
   spriteNoMindState: quadengi_e_r
   spriteToggleLightState: quadengi_l
-  # Pet
-  petSuccessString: petting-success-engineer-cyborg
-  petFailureString: petting-failure-engineer-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#949137"
-  pdaAccentVerticalColor: "#A32D26"
-  # Euphoria end
 
 # Security quadborg
 - type: borgType
