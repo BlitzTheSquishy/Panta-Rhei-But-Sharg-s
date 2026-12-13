@@ -173,29 +173,11 @@
 # Service quadborg
 - type: borgType
   id: quadservice
+  parent: service # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisService
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleService
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMusique
-  - BorgModuleService
-  - BorgModuleClowning
-  - BorgModuleGardening
-  - BorgModuleHarvesting
-  radioChannels:
-  - Science
-  - Service
-  job: Bartender # DeltaV - borg job requirements
-  addComponents: # DeltaV - departmental access
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Service"]]
-  - type: Crawler
+  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -220,12 +202,7 @@
   spriteNoMindState: quadserv_e_r
   spriteToggleLightState: quadserv_l
   # Pet
-  petSuccessString: petting-success-service-cyborg
-  petFailureString: petting-failure-service-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#717059"
-  pdaAccentVerticalColor: "#00cc35"
-  # Euphoria end
+  # Euphoria - removed for parenting
 
 # Janitor quadborg
 - type: borgType

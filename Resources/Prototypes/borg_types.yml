@@ -296,6 +296,7 @@
   addComponents: # DeltaV - departmental access
   - type: AccessReader
     access: [["Command"], ["Robotics"], ["Service"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to service borgs as base.
 
   # Visual
   inventoryTemplateId: borgTall
