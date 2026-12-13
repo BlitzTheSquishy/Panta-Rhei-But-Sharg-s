@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states":
+  [
+    {
+      "name": "m_ears_teshari_regular_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_regular_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_regular_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_regular_ADJ_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_bushy_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_bushy_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_bushy_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_bushy_ADJ_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_spiky_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_spiky_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_spiky_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mohawk_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mohawk_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mohawk_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mohawk_ADJ_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_pointy_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_pointy_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_pointy_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_upright_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_upright_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_upright_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mane_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mane_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mane_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_maneless_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_maneless_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_maneless_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_droopy_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_droopy_ADJ_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_droopy_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_droopy_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_longway_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_longway_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_longway_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_tree_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_tree_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_tree_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_ponytail_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_ponytail_ADJ_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mushroom_ADJ",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_mushroom_FRONT",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_backstrafe_ADJ",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_backstrafe_FRONT",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmohawk_ADJ",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmohawk_FRONT",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thin_ADJ",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thin_FRONT",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmane_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmane_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmane_FRONT_tertiary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmaneless_ADJ_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmaneless_FRONT_primary",
+      "directions": 4
+    },
+    {
+      "name": "m_ears_teshari_feathers_thinmaneless_FRONT_tertiary",
+      "directions": 4
+    }
+  ]
+}
