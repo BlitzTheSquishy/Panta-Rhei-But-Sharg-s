@@ -5,7 +5,6 @@
   # Description
   dummyPrototype: QuadChassisGeneric
   # Functional
-  # Euphoria - Removed for Parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -29,8 +28,6 @@
   spriteHasMindState: quadgen_e
   spriteNoMindState: quadgen_e_r
   spriteToggleLightState: quadgen_l
-  # Pet
-  # Euphoria - removed for parenting
 
 # Engineering quadborg
 - type: borgType
@@ -39,7 +36,6 @@
   # Description
   dummyPrototype: QuadChassisEngineer
   # Functional
-  # Euphoria - Removed for Parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -63,8 +59,6 @@
   spriteHasMindState: quadengi_e
   spriteNoMindState: quadengi_e_r
   spriteToggleLightState: quadengi_l
-  # Pet
-  # Euphoria - removed for parenting
 
 # Security quadborg
 - type: borgType
@@ -73,7 +67,6 @@
   # Description
   dummyPrototype: QuadChassisSecurity
   # Functional
-  # Euphoria - Removed for Parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -97,8 +90,6 @@
   spriteHasMindState: quadsec_e
   spriteNoMindState: quadsec_e_r
   spriteToggleLightState: quadsec_l
-  # Pet
-  # Euphoria - removed for parenting
 
 # Salvage quadborg
 - type: borgType
@@ -107,7 +98,6 @@
   # Description
   dummyPrototype: QuadChassisMining
   # Functional
-  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -131,9 +121,6 @@
   spriteHasMindState: quadsalv_e
   spriteNoMindState: quadsalv_e_r
   spriteToggleLightState: quadsalv_l
-  # Pet
-  # Euphoria - removed for parenting
-
 
 # Medical quadborg
 - type: borgType
@@ -142,7 +129,6 @@
   # Description
   dummyPrototype: QuadChassisMedical
   # Functional
-  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -166,9 +152,6 @@
   spriteHasMindState: quadmed_e
   spriteNoMindState: quadmed_e_r
   spriteToggleLightState: quadmed_l
-  # Pet
-  # Euphoria - removed for parenting
-
 
 # Service quadborg
 - type: borgType
@@ -177,7 +160,6 @@
   # Description
   dummyPrototype: QuadChassisService
   # Functional
-  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -201,8 +183,6 @@
   spriteHasMindState: quadserv_e
   spriteNoMindState: quadserv_e_r
   spriteToggleLightState: quadserv_l
-  # Pet
-  # Euphoria - removed for parenting
 
 # Janitor quadborg
 - type: borgType
@@ -211,7 +191,6 @@
   # Description
   dummyPrototype: QuadChassisJanitor
   # Functional
-  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -236,8 +215,6 @@
   spriteHasMindState: quadjani_e
   spriteNoMindState: quadjani_e_r
   spriteToggleLightState: quadjani_l
-  # Pet
-  # Euphoria - removed for parenting
 
 # Science borg
 - type: borgType
@@ -302,7 +279,6 @@
   # Description
   dummyPrototype: QuadChassisResearch
   # Functional
-  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -326,5 +302,3 @@
   spriteHasMindState: quadres_e
   spriteNoMindState: quadres_e_r
   spriteToggleLightState: quadres_l
-  # Pet
-  # Euphoria - removed for parenting
