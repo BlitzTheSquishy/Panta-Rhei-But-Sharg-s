@@ -29,7 +29,7 @@
   spriteHasMindState: quadgen_e
   spriteNoMindState: quadgen_e_r
   spriteToggleLightState: quadgen_l
-  # Petting
+  # Pet
   # Euphoria - removed for parenting
 
 # Engineering quadborg
@@ -63,7 +63,7 @@
   spriteHasMindState: quadengi_e
   spriteNoMindState: quadengi_e_r
   spriteToggleLightState: quadengi_l
-  # Petting
+  # Pet
   # Euphoria - removed for parenting
 
 # Security quadborg
@@ -97,7 +97,7 @@
   spriteHasMindState: quadsec_e
   spriteNoMindState: quadsec_e_r
   spriteToggleLightState: quadsec_l
-  # Petting
+  # Pet
   # Euphoria - removed for parenting
 
 # Salvage quadborg
@@ -288,8 +288,8 @@
   spriteNoMindState: research_e_r
   spriteToggleLightState: research_l
   # Pet
-  petSuccessString: petting-success-research-cyborg
-  petFailureString: petting-failure-research-cyborg
+  petSuccessString: Pet-success-research-cyborg
+  petFailureString: Pet-failure-research-cyborg
   # Euphoria start: Borg PDA
   pdaBorderColor: "#d7d7d0"
   pdaAccentVerticalColor: "#8900c9"
