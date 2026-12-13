@@ -2,20 +2,10 @@
 # NiKa
 - type: borgType
   id: nikaborggeneric
+  parent: generic
   # Description
   dummyPrototype: NikaChassisGeneric
   # Functional
-  extraModuleCount: 5
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleInflatable
-  - BorgModuleArtifact
-  - BorgModuleAnomaly
-  radioChannels:
-  - Science
   # Visual
   clientComponents:
   - type: Sprite
@@ -38,27 +28,14 @@
   spriteHasMindState: nikagen_e
   spriteNoMindState: nikagen_e_r
   spriteToggleLightState: nikagen_l
-  # Pet
-  petSuccessString: petting-success-generic-cyborg
-  petFailureString: petting-failure-generic-cyborg
 
 # NiKo
 - type: borgType
   id: nikoborggeneric
+  parent: generic
   # Description
   dummyPrototype: NikoChassisGeneric
   # Functional
-  extraModuleCount: 5
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleInflatable
-  - BorgModuleArtifact
-  - BorgModuleAnomaly
-  radioChannels:
-  - Science
   # Visual
   clientComponents:
   - type: Sprite
@@ -81,39 +58,15 @@
   spriteHasMindState: nikogen_e
   spriteNoMindState: nikogen_e_r
   spriteToggleLightState: nikogen_l
-  # Pet
-  petSuccessString: petting-success-generic-cyborg
-  petFailureString: petting-failure-generic-cyborg
 
 # Engineer
 # NiKa
 - type: borgType
   id: nikaborgengineering
+  parent: engineering
   # Description
   dummyPrototype: NikaChassisEngineer
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleEngineering
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleConstruction
-  - BorgModuleRCD
-  - BorgModuleCable
-  radioChannels:
-  - Science
-  - Engineering
-  lawset: Engineer
-  job: StationEngineer
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-orange
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Engineering"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -136,41 +89,14 @@
   spriteHasMindState: nikaeng_e
   spriteNoMindState: nikaeng_e_r
   spriteToggleLightState: nikaeng_l
-  # Pet
-  petSuccessString: petting-success-engineer-cyborg
-  petFailureString: petting-failure-engineer-cyborg
-  # Borg PDA
-  pdaBorderColor: "#949137"
-  pdaAccentVerticalColor: "#A32D26"
 
 #NiKo
 - type: borgType
   id: nikoborgengineering
+  parent: engineering
   # Description
   dummyPrototype: NikoChassisEngineer
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleEngineering
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleConstruction
-  - BorgModuleRCD
-  - BorgModuleCable
-  radioChannels:
-  - Science
-  - Engineering
-  lawset: Engineer
-  job: StationEngineer
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-orange
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Engineering"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -193,54 +119,15 @@
   spriteHasMindState: nikoeng_e
   spriteNoMindState: nikoeng_e_r
   spriteToggleLightState: nikoeng_l
-  # Pet
-  petSuccessString: petting-success-engineer-cyborg
-  petFailureString: petting-failure-engineer-cyborg
-  # Borg PDA
-  pdaBorderColor: "#949137"
-  pdaAccentVerticalColor: "#A32D26"
 
 # Security
 # NiKa
 - type: borgType
   id: nikaborgsecurity
+  parent: security
   # Description
   dummyPrototype: NikaChassisSecurity
   # Functional
-  extraModuleCount: 2
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleSecurity
-  defaultModules:
-  - BorgModuleSecurityDeescalate
-  - BorgModuleSecurityPatrol
-  lawset: SiliconPolice
-  job: SecurityOfficer
-  addComponents:
-  - type: FlashImmunity
-  - type: ShowMindShieldIcons
-  - type: ShowCriminalRecordIcons
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      100: Critical
-      200: Dead
-    stateAlertDict:
-      Alive: BorgHealth
-      Critical: BorgCrit
-      Dead: BorgDead
-    showOverlays: false
-    allowRevives: true
-  - type: Fiber # red plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-red
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Security"]]
-  - type: Crawler
-  radioChannels:
-  - Science
-  - Security
   # Visual
   clientComponents:
   - type: Sprite
@@ -263,52 +150,14 @@
   spriteHasMindState: nikasec_e
   spriteNoMindState: nikasec_e_r
   spriteToggleLightState: nikasec_l
-  # Pet
-  petSuccessString: petting-success-security-cyborg
-  petFailureString: petting-failure-security-cyborg
-  # Borg PDA
-  pdaBorderColor: "#A32D26"
 
 # NiKo
 - type: borgType
   id: nikoborgsecurity
+  parent: security
   # Description
   dummyPrototype: NikoChassisSecurity
   # Functional
-  extraModuleCount: 2
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleSecurity
-  defaultModules:
-  - BorgModuleSecurityDeescalate
-  - BorgModuleSecurityPatrol
-  lawset: SiliconPolice
-  job: SecurityOfficer
-  addComponents:
-  - type: FlashImmunity
-  - type: ShowMindShieldIcons
-  - type: ShowCriminalRecordIcons
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      100: Critical
-      200: Dead
-    stateAlertDict:
-      Alive: BorgHealth
-      Critical: BorgCrit
-      Dead: BorgDead
-    showOverlays: false
-    allowRevives: true
-  - type: Fiber # red plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-red
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Security"]]
-  - type: Crawler
-  radioChannels:
-  - Science
-  - Security
   # Visual
   clientComponents:
   - type: Sprite
@@ -331,41 +180,15 @@
   spriteHasMindState: nikosec_e
   spriteNoMindState: nikosec_e_r
   spriteToggleLightState: nikosec_l
-  # Pet
-  petSuccessString: petting-success-security-cyborg
-  petFailureString: petting-failure-security-cyborg
-  # Borg PDA
-  pdaBorderColor: "#A32D26"
 
 # Salvage
 # NiKa
 - type: borgType
   id: nikaborgsalvage
+  parent: mining
   # Description
   dummyPrototype: NikaChassisSalvage
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleCargo
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMining
-  - BorgModuleTraversal
-  - BorgModuleAppraisal
-  lawset: Salvage
-  job: SalvageSpecialist
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-brown
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Salvage"]]
-  - type: Crawler
-  radioChannels:
-  - Supply
-  - Science
   # Visual
   clientComponents:
   - type: Sprite
@@ -388,41 +211,14 @@
   spriteHasMindState: nikacargo_e
   spriteNoMindState: nikacargo_e_r
   spriteToggleLightState: nikacargo_l
-  # Pet
-  petSuccessString: petting-success-salvage-cyborg
-  petFailureString: petting-failure-salvage-cyborg
-  # Borg PDA
-  pdaBorderColor: "#af9366"
-  pdaAccentVerticalColor: "#8900c9"
 
 # NiKo
 - type: borgType
   id: nikoborgsalvage
+  parent: mining
   # Description
   dummyPrototype: NikoChassisSalvage
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleCargo
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMining
-  - BorgModuleTraversal
-  - BorgModuleAppraisal
-  lawset: Salvage
-  job: SalvageSpecialist
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-brown
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Salvage"]]
-  - type: Crawler
-  radioChannels:
-  - Supply
-  - Science
   # Visual
   clientComponents:
   - type: Sprite
@@ -445,56 +241,15 @@
   spriteHasMindState: nikocargo_e
   spriteNoMindState: nikocargo_e_r
   spriteToggleLightState: nikocargo_l
-  # Pet
-  petSuccessString: petting-success-salvage-cyborg
-  petFailureString: petting-failure-salvage-cyborg
-  # Borg PDA
-  pdaBorderColor: "#af9366"
-  pdaAccentVerticalColor: "#8900c9"
 
 # Medical
 # NiKa
 - type: borgType
   id: nikaborgmedical
+  parent: medical
   # Description
   dummyPrototype: NikaChassisMedical
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleMedical
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleChemical
-  - BorgModuleTopicals
-  - BorgModuleRescue
-  radioChannels:
-  - Science
-  - Medical
-  lawset: Medical
-  job: MedicalDoctor
-  addComponents:
-  - type: SolutionScanner
-  - type: ShowHealthBars
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical
-  - type: ShowHealthIcons
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical
-  - type: ShowTriageIcons
-  - type: FabricateCandy
-    actions:
-    - ActionFabricateLollipop
-    - ActionFabricateGumball
-  - type: Fiber # white plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-white
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Medical"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -517,55 +272,14 @@
   spriteHasMindState: nikamed_e
   spriteNoMindState: nikamed_e_r
   spriteToggleLightState: nikamed_l
-  # Pet
-  petSuccessString: petting-success-medical-cyborg
-  petFailureString: petting-failure-medical-cyborg
-  # Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#447987"
 
 # NiKo
 - type: borgType
   id: nikoborgmedical
+  parent: medical
   # Description
   dummyPrototype: NikoChassisMedical
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleMedical
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleChemical
-  - BorgModuleTopicals
-  - BorgModuleRescue
-  radioChannels:
-  - Science
-  - Medical
-  lawset: Medical
-  job: MedicalDoctor
-  addComponents:
-  - type: SolutionScanner
-  - type: ShowHealthBars
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical
-  - type: ShowHealthIcons
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical
-  - type: ShowTriageIcons
-  - type: FabricateCandy
-    actions:
-    - ActionFabricateLollipop
-    - ActionFabricateGumball
-  - type: Fiber # white plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-white
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Medical"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -588,40 +302,15 @@
   spriteHasMindState: nikomed_e
   spriteNoMindState: nikomed_e_r
   spriteToggleLightState: nikomed_l
-  # Pet
-  petSuccessString: petting-success-medical-cyborg
-  petFailureString: petting-failure-medical-cyborg
-  # Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#447987"
 
 # Service
 # NiKa
 - type: borgType
   id: nikaborgservice
+  parent: service
   # Description
   dummyPrototype: NikaChassisService
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleService
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMusique
-  - BorgModuleService
-  - BorgModuleClowning
-  - BorgModuleGardening
-  - BorgModuleHarvesting
-  radioChannels:
-  - Science
-  - Service
-  job: Bartender
-  addComponents:
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Service"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -644,39 +333,14 @@
   spriteHasMindState: nikaserv_e
   spriteNoMindState: nikaserv_e_r
   spriteToggleLightState: nikaserv_l
-  # Pet
-  petSuccessString: petting-success-service-cyborg
-  petFailureString: petting-failure-service-cyborg
-  # Borg PDA
-  pdaBorderColor: "#717059"
-  pdaAccentVerticalColor: "#00cc35"
 
 # NiKo
 - type: borgType
   id: nikoborgservice
+  parent: service
   # Description
   dummyPrototype: NikoChassisService
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleService
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMusique
-  - BorgModuleService
-  - BorgModuleClowning
-  - BorgModuleGardening
-  - BorgModuleHarvesting
-  radioChannels:
-  - Science
-  - Service
-  job: Bartender
-  addComponents:
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Service"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -699,41 +363,15 @@
   spriteHasMindState: nikoserv_e
   spriteNoMindState: nikoserv_e_r
   spriteToggleLightState: nikoserv_l
-  # Pet
-  petSuccessString: petting-success-service-cyborg
-  petFailureString: petting-failure-service-cyborg
-  # Borg PDA
-  pdaBorderColor: "#717059"
-  pdaAccentVerticalColor: "#00cc35"
 
 # Janitor
 # NiKa
 - type: borgType
   id: nikaborgjanitor
+  parent: janitor
   # Description
   dummyPrototype: NikaChassisJanitor
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleJanitor
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleCleaning
-  - BorgModuleCustodial
-  radioChannels:
-  - Science
-  - Service
-  lawset: Janitor
-  job: Janitor
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-purple
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Janitor"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -756,39 +394,14 @@
   spriteHasMindState: nikajani_e
   spriteNoMindState: nikajani_e_r
   spriteToggleLightState: nikajani_l
-  # Pet
-  petSuccessString: petting-success-janitor-cyborg
-  petFailureString: petting-failure-janitor-cyborg
-  # Borg PDA
-  pdaBorderColor: "#5D2D56"
 
 # NiKo
 - type: borgType
   id: nikoborgjanitor
+  parent: janitor
   # Description
   dummyPrototype: NikoChassisJanitor
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleJanitor
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleCleaning
-  - BorgModuleCustodial
-  radioChannels:
-  - Science
-  - Service
-  lawset: Janitor
-  job: Janitor
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-purple
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Janitor"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -811,39 +424,15 @@
   spriteHasMindState: nikojani_e
   spriteNoMindState: nikojani_e_r
   spriteToggleLightState: nikojani_l
-  # Pet
-  petSuccessString: petting-success-janitor-cyborg
-  petFailureString: petting-failure-janitor-cyborg
-  # Borg PDA
-  pdaBorderColor: "#5D2D56"
 
 # Research
 # NiKa
 - type: borgType
   id: nikaborgresearch
+  parent: research
   # Description
   dummyPrototype: NikaChassisResearch
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleScience
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleSpecializedArtifact
-  - BorgModuleSpecializedAnomaly
-  radioChannels:
-  - Science
-  lawset: Research
-  job: Scientist
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-grey
-  - type: AccessReader
-    access: [["Command"], ["Robotics"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -866,39 +455,14 @@
   spriteHasMindState: nikasci_e
   spriteNoMindState: nikasci_e_r
   spriteToggleLightState: nikasci_l
-  # Pet
-  petSuccessString: petting-success-research-cyborg
-  petFailureString: petting-failure-research-cyborg
-  # Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#8900c9"
 
 # NiKo
 - type: borgType
   id: nikoborgresearch
+  parent: research
   # Description
   dummyPrototype: NikoChassisResearch
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleScience
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleSpecializedArtifact
-  - BorgModuleSpecializedAnomaly
-  radioChannels:
-  - Science
-  lawset: Research
-  job: Scientist
-  addComponents:
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-grey
-  - type: AccessReader
-    access: [["Command"], ["Robotics"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -921,9 +485,3 @@
   spriteHasMindState: nikosci_e
   spriteNoMindState: nikosci_e_r
   spriteToggleLightState: nikosci_l
-  # Pet
-  petSuccessString: petting-success-research-cyborg
-  petFailureString: petting-failure-research-cyborg
-  # Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#8900c9"
