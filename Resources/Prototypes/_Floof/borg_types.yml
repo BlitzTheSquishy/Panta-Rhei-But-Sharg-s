@@ -1,7 +1,7 @@
 # Generic quadborg
 - type: borgType
   id: quadgeneric
-  parent: generic
+  parent: generic # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisGeneric
   # Functional
@@ -35,7 +35,7 @@
 # Engineering quadborg
 - type: borgType
   id: quadengineering
-  parent: engineering
+  parent: engineering # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisEngineer
   # Functional
@@ -69,7 +69,7 @@
 # Security quadborg
 - type: borgType
   id: quadsecurity
-  parent: security
+  parent: security # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisSecurity
   # Functional
