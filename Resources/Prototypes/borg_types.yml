@@ -168,6 +168,7 @@
     fiberColor: fibers-purple
   - type: AccessReader
     access: [["Command"], ["Robotics"], ["Janitor"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to jani borgs as base.
 
   radioChannels:
   - Science

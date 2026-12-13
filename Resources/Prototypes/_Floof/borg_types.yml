@@ -207,30 +207,11 @@
 # Janitor quadborg
 - type: borgType
   id: quadjanitor
+  parent: janitor # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisJanitor
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleJanitor
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleCleaning
-  - BorgModuleCustodial
-  radioChannels:
-  - Science
-  - Service
-  lawset: Janitor # DeltaV - Custom lawset
-  job: Janitor # DeltaV - borg job requirements
-  addComponents: # DeltaV - departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-purple
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Janitor"]]
-  - type: Crawler
+  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -256,11 +237,7 @@
   spriteNoMindState: quadjani_e_r
   spriteToggleLightState: quadjani_l
   # Pet
-  petSuccessString: petting-success-janitor-cyborg
-  petFailureString: petting-failure-janitor-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#5D2D56"
-  # Euphoria end
+  # Euphoria - removed for parenting
 
 # Science borg
 - type: borgType
