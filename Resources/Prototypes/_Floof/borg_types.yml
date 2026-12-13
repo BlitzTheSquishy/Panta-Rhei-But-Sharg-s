@@ -288,8 +288,8 @@
   spriteNoMindState: research_e_r
   spriteToggleLightState: research_l
   # Pet
-  petSuccessString: Pet-success-research-cyborg
-  petFailureString: Pet-failure-research-cyborg
+  petSuccessString: petting-success-research-cyborg
+  petFailureString: petting-failure-research-cyborg
   # Euphoria start: Borg PDA
   pdaBorderColor: "#d7d7d0"
   pdaAccentVerticalColor: "#8900c9"
