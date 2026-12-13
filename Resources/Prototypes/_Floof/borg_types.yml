@@ -60,43 +60,11 @@
 # Security quadborg
 - type: borgType
   id: quadsecurity
+  parent: security
   # Description
   dummyPrototype: QuadChassisSecurity
   # Functional
-  extraModuleCount: 2
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleSecurity
-  defaultModules:
-  - BorgModuleSecurityDeescalate
-  - BorgModuleSecurityPatrol
-  lawset: SiliconPolice
-  job: SecurityOfficer
-  addComponents:
-  - type: FlashImmunity
-  - type: ShowMindShieldIcons
-  - type: ShowCriminalRecordIcons
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      100: Critical
-      200: Dead
-    stateAlertDict:
-      Alive: BorgHealth
-      Critical: BorgCrit
-      Dead: BorgDead
-    showOverlays: false
-    allowRevives: true
-  - type: Fiber # red plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-red
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Security"]]
-  - type: Crawler
-  radioChannels:
-  - Science
-  - Security
+  # Euphoria - Removed for Parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -120,13 +88,8 @@
   spriteHasMindState: quadsec_e
   spriteNoMindState: quadsec_e_r
   spriteToggleLightState: quadsec_l
-  # Pet
-  petSuccessString: petting-success-security-cyborg
-  petFailureString: petting-failure-security-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#A32D26"
-  # Euphoria end
-
+  # Petting
+  # Euphoria - removed for parenting
 
 # Salvage quadborg
 - type: borgType
