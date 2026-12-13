@@ -262,6 +262,7 @@
     fiberColor: fibers-grey
   - type: AccessReader
     access: [["Command"], ["Robotics"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to sci borgs as base.
   radioChannels:
   - Science
   # Visual
@@ -297,29 +298,11 @@
 # Science quadborg
 - type: borgType
   id: quadresearch
+  parent: research # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisResearch
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleScience
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleSpecializedArtifact
-  - BorgModuleSpecializedAnomaly
-  radioChannels:
-  - Science
-  lawset: Research
-  job: Scientist
-  addComponents: # DeltaV - departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-grey
-  - type: AccessReader
-    access: [["Command"], ["Robotics"]]
-  - type: Crawler
+  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -344,9 +327,4 @@
   spriteNoMindState: quadres_e_r
   spriteToggleLightState: quadres_l
   # Pet
-  petSuccessString: petting-success-research-cyborg
-  petFailureString: petting-failure-research-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#8900c9"
-  # Euphoria end
+  # Euphoria - removed for parenting
