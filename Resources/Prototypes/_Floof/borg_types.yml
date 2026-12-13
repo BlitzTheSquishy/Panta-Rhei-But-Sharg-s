@@ -4,6 +4,9 @@
   parent: generic
   # Description
   dummyPrototype: QuadChassisGeneric
+  # Functional
+  # Euphoria - Removed for Parenting
+  # Visual
   clientComponents:
   - type: Sprite
     scale: 0.75, 0.75
@@ -26,6 +29,8 @@
   spriteHasMindState: quadgen_e
   spriteNoMindState: quadgen_e_r
   spriteToggleLightState: quadgen_l
+  # Petting
+  # Euphoria - removed for parenting
 
 # Engineering quadborg
 - type: borgType
@@ -34,6 +39,8 @@
   # Description
   dummyPrototype: QuadChassisEngineer
   # Functional
+  # Euphoria - Removed for Parenting
+  # Visual
   clientComponents:
   - type: Sprite
     scale: 0.75, 0.75
@@ -56,6 +63,8 @@
   spriteHasMindState: quadengi_e
   spriteNoMindState: quadengi_e_r
   spriteToggleLightState: quadengi_l
+  # Petting
+  # Euphoria - removed for parenting
 
 # Security quadborg
 - type: borgType
