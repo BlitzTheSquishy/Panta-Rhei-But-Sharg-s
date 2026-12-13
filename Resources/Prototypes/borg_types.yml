@@ -20,6 +20,8 @@
   - BorgModuleAnomaly
   radioChannels:
   - Science
+  addComponents:
+    - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to gen borgs as base.
 
   # Visual
   inventoryTemplateId: borgShort
