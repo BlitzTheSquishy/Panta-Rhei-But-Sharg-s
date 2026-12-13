@@ -7,7 +7,7 @@ using Content.Shared.Silicons.Laws; // DeltaV
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
+using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array; // Euphoria
 
 namespace Content.Shared.Silicons.Borgs;
 
@@ -16,7 +16,7 @@ namespace Content.Shared.Silicons.Borgs;
 /// </summary>
 /// <seealso cref="SharedBorgSwitchableTypeSystem"/>
 [Prototype(-5)] // DeltaV - force load after shaders
-public sealed partial class BorgTypePrototype : IPrototype, IInheritingPrototype
+public sealed partial class BorgTypePrototype : IPrototype, IInheritingPrototype // Euphoria - Add IInheritingPrototype
 {
     private static readonly ProtoId<SoundCollectionPrototype> DefaultFootsteps = new("FootstepBorg");
 
