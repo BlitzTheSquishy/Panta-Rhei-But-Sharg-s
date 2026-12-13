@@ -138,45 +138,11 @@
 # Medical quadborg
 - type: borgType
   id: quadmedical
+  parent: medical # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisMedical
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleMedical
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleChemical
-  - BorgModuleTopicals
-  - BorgModuleRescue
-  radioChannels:
-  - Science
-  - Medical
-  lawset: Medical # DeltaV: Custom lawset
-  job: MedicalDoctor # DeltaV - borg job requirements
-  addComponents:
-  - type: SolutionScanner
-  - type: ShowHealthBars
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical # DeltaV - Kitsune
-  - type: ShowHealthIcons
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical # DeltaV - Kitsune
-  - type: ShowTriageIcons # Euphoria - Add triage icons to standard crew-aligned medical HUDs
-  - type: FabricateCandy # DeltaV - The medical cyborg can generate candies filled with medicine.
-    actions:
-    - ActionFabricateLollipop
-    - ActionFabricateGumball
-  - type: Fiber # DeltaV - white plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-white
-  - type: AccessReader # DeltaV - departmental access
-    access: [["Command"], ["Robotics"], ["Medical"]]
-  - type: Crawler
+  # Euphoria - removed for parenting
   # Visual
   clientComponents:
   - type: Sprite
@@ -201,12 +167,7 @@
   spriteNoMindState: quadmed_e_r
   spriteToggleLightState: quadmed_l
   # Pet
-  petSuccessString: petting-success-medical-cyborg
-  petFailureString: petting-failure-medical-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#447987"
-  # Euphoria end
+  # Euphoria - removed for parenting
 
 
 # Service quadborg

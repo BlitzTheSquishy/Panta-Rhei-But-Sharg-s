@@ -238,6 +238,7 @@
     fiberColor: fibers-white
   - type: AccessReader # DeltaV - departmental access
     access: [["Command"], ["Robotics"], ["Medical"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to med borgs as base.
 
   # Visual
   inventoryTemplateId: borgDutch
