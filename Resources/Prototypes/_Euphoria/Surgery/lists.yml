@@ -44,6 +44,21 @@
   - insertLiver
   - removeBrain
   - insertBrain
+  # Intentionally NO lung surgery
+  - removeStomach
+  - insertStomach
+  - removeAppendix
+  - insertAppendix
+  - removePenis
+  - insertPenis
+  - removeBreasts
+  - insertBreasts
+  - removeRectum
+  - insertRectum
+  - removeVagina
+  - insertVagina
+  - removeKidneys
+  - insertKidneys
   - moveBonesHead
   - replaceBonesHead
   - treatBurns
