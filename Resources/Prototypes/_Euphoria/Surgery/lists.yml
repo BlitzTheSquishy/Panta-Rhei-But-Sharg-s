@@ -28,3 +28,22 @@
   - insertCore
   - removeSacs
   - insertSacs
+
+- type: surgeryList
+  id: feroxi
+  actions:
+  - feroxiRetractMusclesTorso
+  - feroxiReplaceMusclesTorso
+  - openSkinTorso
+  - closeSkinTorso
+  - openSkinHead
+  - closeSkinHead
+  - removeHeart
+  - insertHeart
+  - removeLiver
+  - insertLiver
+  - removeBrain
+  - insertBrain
+  - moveBonesHead
+  - replaceBonesHead
+  - treatBurns
